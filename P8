@@ -1,0 +1,53 @@
+Aim : Solve Sums on subnetting
+1 . 192.168.10.11/24 where host is 50 , Find new network & New Broadcast.
+Solution :
+Step 1 :
+Network = 192.168.10.11/24
+• As it is belong to class C
+• As host is 50 ∴ 50+2=52 hosts
+Step 2 :
+• Subnet Mark = 255.255.255.0
+Step 3 :
+Wild Card Mask (WCM) = 0.0.0.255
+Step 4 :
+• Choose from range suitable to host 52
+Step 5 :
+2 ⁶ = 64 [0 - 63]
+n = 2 ⁿ
+n = 6
+Step 6 :
+• Total Network bit is 32
+= 32 – n
+= 32 – 6
+= 26
+Step 7 :
+11111111.11111111.11111111.11000000
+Step 8 :
+• New Network = 192.168.10.192/26
+• New Broadcast = 192.168.10.255/26
+
+2 . (92.(68.10.1)/24 where host is 28, Find new network & new broadcast.
+Solution :
+Step 1 :
+Network = (92.(68.10.1)/24
+As it belong to class 'C'
+and host = 28 ∴ 28+2 = 30 hosts
+Step 2 :
+• Subnet Mask = 255.255.255.0
+Step 3 :
+Wild Card Mask (WCM) = 0.0.0.255
+Step 4:
+• Choose from range suitable to host 30
+Step 5 :
+2⁵ = 32 [0-31]
+n = 2 ⁿ
+n = 5
+Step 6 :
+• The network bit is 32
+∴ 32 – n
+= 32 – 5 = 27
+Step 7 :
+11111111.11111111.11111111.11100000
+Step 8 :
+• New Network = 192.168.10.224/27
+• New Broadcast = 192.168.10.255/27
