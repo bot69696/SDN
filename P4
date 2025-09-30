@@ -1,0 +1,4 @@
+Aim: Perform Port Scanning to find out open and closed ports over the network:
+Intense scan, No ping: 192.168.1.10
+Ping scan: google.com
+Quick scan: google.com
