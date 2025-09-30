@@ -1,0 +1,10 @@
+AIM: Perform Backup and Restore of Running Config:
+Take One router 2911 and Server PT and connect copper cross wire
+Assign Ip Router 10.0.0.1 and Server 10.0.0.2
+Open router CLI and if you are in (config) than exit
+Type command: copy running-config tftp
+give ip 10.10.0.1 and any name
+Than open the server and go to service > tftp > See file
+Step 2: Restore
+Open CLI and write: copy tftp: running-config
+Assign IP 10.10.0.2 and Name
