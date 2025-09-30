@@ -1,0 +1,5 @@
+Aim: Perform Basic Commands in Cisco Packet Tracer:
+Take 2 PC and one router and switch and connect through copper-straight-wire
+router name 2811 and switch-pt
+assign 10.10.0.0 to router and 10.10.0.1 and 10.10.0.2 to PCs
+Than PC>DESKTOP>CMD: perform ping, tracert, netstat, nslookup
