@@ -1,0 +1,12 @@
+Aim: Configuring DHCP to show how dynamic IP given to the network:
+Take 2 PC and a switch and router and connect through copper straight
+Router name 2811 and Switch name Switch-pt
+Asign IP 10.10.0.0 to router and 10.10.0.1 and 10.10.0.2 to PCs
+On ROUTER CLI perform:
+#ip dhcp pool mscCS
+#network 10.10.0.0 255.0.0.0
+#default-router 10.10.0.0
+#dns-server 10.10.0.0
+#ex
+#ip dhcp excluded-address 10.10.0.0
+Than after that Open both PC and Go to Desktop > Ip config > Tick DHCP
