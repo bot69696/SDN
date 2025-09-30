@@ -1,0 +1,4 @@
+AIM: Perform Packet Sniffing:
+Go to wireshark > Select LAN > Statistics > I/O graph
+Statistics > Conversion
+Filter it: tcp.port==80 || udp.port==80
