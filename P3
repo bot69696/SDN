@@ -1,0 +1,3 @@
+Integrating Wireshark with Nmap:
+First on PC go to CMD and perform: Nmap -sS scanme.nmap.org -p22,80
+Than Open Wireshark and filter it: tcp.flags.syn
