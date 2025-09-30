@@ -1,0 +1,17 @@
+Aim: Perform ACL(Access Control List)
+Topology: Take 2 router named 2911
+3 switches named 2960-24TT or 24 and 6 PCs
+Coneect all through copper straight and assign IP
+Starting 10.0.0.1 and following
+Than on PC ping and show its working
+Than config the first router CLI: router rip
+                                  network 10.0.0.0, network 20.0.0.0, 40
+For second router 30 and 40 and than lastly #ex
+Than do this command in first router: 
+#access-list 1 deny host 10.0.0.2
+#access-list 1 permit any
+#int or interface GigabitEthernet0/0 or 0/1
+#no ip access-group 1 out
+#ip access-group 1 in
+#exit or ex
+This shall block the ping in PCs
